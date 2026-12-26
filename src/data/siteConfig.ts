@@ -63,7 +63,7 @@ export const siteConfig: SiteConfig = {
   destinationUrl: 'https://eatforme.vercel.app',
   logoPath: 'assets/logo/app-icon-source.jpeg',
   logoSurface: 'ivory-card',
-  musicEnabled: false,
+  musicEnabled: true,
   musicPath: 'assets/music/theme.mp3',
   footerNote:
     'Wishing you the warmest holidays and the brightest new year. Thank you for being my favorite part of this one.',
